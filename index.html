@@ -4,6 +4,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dashboard Pengadaan Barang - Pegadaian</title>
+    <script>
+        // ============================================================
+        //  AUTH GUARD - Cek sesi login sebelum halaman dimuat
+        //  Harus di <head> agar redirect terjadi sebelum render
+        // ============================================================
+        // Auth guard: cek session cookie via server DAN localStorage sebagai fallback cepat
+        // Server check dilakukan setelah DOM load (lihat initUserDisplay)
+        (function authGuard() {
+            var SESSION_KEY = 'pengadaan_user_session';
+            var sessionData = sessionStorage.getItem(SESSION_KEY) || localStorage.getItem(SESSION_KEY);
+            if (!sessionData) {
+                window.location.replace('login.html');
+                document.write('');
+            }
+        })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
@@ -390,6 +406,7 @@
             border-radius: 10px;
             background: white;
             transition: all 0.3s ease;
+            flex-wrap: wrap;   /* ← tambahan ini */
         }
 
         .date-filter:focus-within {
@@ -408,6 +425,8 @@
             font-family: 'DM Sans', sans-serif;
             font-size: 0.95rem;
             width: 130px;
+            min-width: 0;      /* ← tambahan ini */
+            flex-shrink: 1;    /* ← tambahan ini */
         }
 
         .date-separator {
@@ -1081,8 +1100,8 @@
             </div>
             <div class="user-section">
                 <div class="user-info">
-                    <div class="user-name">Administrator</div>
-                    <div class="user-role">Bagian Pengadaan</div>
+                    <div class="user-name" id="displayNama">Administrator</div>
+                    <div class="user-role" id="displayRole">Bagian Pengadaan</div>
                 </div>
                 <button class="logout-btn" onclick="handleLogout()">
                     <i class="fas fa-sign-out-alt"></i> Keluar
@@ -1338,7 +1357,7 @@
                 showLoading();
                 clearError();
 
-                const response = await fetch('get_data.php');
+                const response = await fetch('get_data.php', { credentials: 'include', cache: 'no-store' });
                 const result = await response.json();
 
                 if (!result.success) {
@@ -1375,6 +1394,7 @@
         }
 
         document.addEventListener('DOMContentLoaded', function() {
+            initUserDisplay();
             fetchDataFromGoogleSheets();
             setupFilters();
         });
@@ -1500,9 +1520,9 @@
                                 <button class="btn btn-primary" onclick="viewDetail(${originalIndex})">
                                     <i class="fas fa-eye"></i> Detail
                                 </button>
-                                <button class="btn btn-success" onclick="openUpdateModal(${originalIndex})" title="Update Status">
+                                ${canEdit() ? `<button class="btn btn-success" onclick="openUpdateModal(${originalIndex})" title="Update Status">
                                     <i class="fas fa-edit"></i>
-                                </button>
+                                </button>` : ''}
                             </div>
                         </td>
                     </tr>
@@ -1862,10 +1882,83 @@
             fetchDataFromGoogleSheets();
         }
 
-        function handleLogout() {
-            if (confirm('Yakin ingin keluar?')) {
-                alert('Logout berhasil!');
-                location.reload();
+        // ============================================================
+        //  SESSION MANAGEMENT
+        // ============================================================
+        const SESSION_KEY = 'pengadaan_user_session';
+
+        function getSession() {
+            const raw = sessionStorage.getItem(SESSION_KEY) || localStorage.getItem(SESSION_KEY);
+            if (!raw) return null;
+            try { return JSON.parse(raw); } catch(e) { return null; }
+        }
+
+        // ─── Role helpers ───────────────────────────────────────────
+        function getUserRole() {
+            const session = getSession();
+            return session ? (session.role || 'Staff') : 'Viewer';
+        }
+
+        function canEdit() {
+            const role = getUserRole();
+            return role === 'Administrator' || role === 'Staff';
+        }
+
+        async function initUserDisplay() {
+            // Verifikasi session ke server (lapisan keamanan utama)
+            try {
+                const res = await fetch('check_session.php', { credentials: 'include', cache: 'no-store' });
+                const result = await res.json();
+                if (!result.valid) {
+                    // Session server tidak valid -> logout paksa
+                    sessionStorage.removeItem(SESSION_KEY);
+                    localStorage.removeItem(SESSION_KEY);
+                    window.location.replace('login.html');
+                    return;
+                }
+                // Update localStorage dengan data terbaru dari server
+                const storage = localStorage.getItem(SESSION_KEY) ? localStorage : sessionStorage;
+                const current = JSON.parse(storage.getItem(SESSION_KEY) || '{}');
+                storage.setItem(SESSION_KEY, JSON.stringify({ ...current, ...result.user }));
+            } catch (e) {
+                // Server tidak bisa dihubungi, fallback ke localStorage (offline tolerance)
+                console.warn('check_session.php tidak tersedia, pakai cache lokal');
+                const session = getSession();
+                if (!session) {
+                    window.location.replace('login.html');
+                    return;
+                }
+            }
+
+            const session = getSession();
+            if (!session) { window.location.replace('login.html'); return; }
+
+            document.getElementById('displayNama').textContent = session.nama || session.username || 'Pengguna';
+
+            const role = session.role || 'Staff';
+            const roleEl = document.getElementById('displayRole');
+            roleEl.textContent = role;
+
+            // Badge read-only untuk Viewer
+            if (role === 'Viewer') {
+                roleEl.insertAdjacentHTML('afterend',
+                    '<span id="viewerBadge" style="background:rgba(255,165,0,0.25);color:#ffd700;' +
+                    'font-size:0.72rem;padding:2px 8px;border-radius:20px;font-weight:600;' +
+                    'letter-spacing:0.3px;vertical-align:middle;margin-left:6px;">&#128065; Read Only</span>'
+                );
+            }
+        }
+
+        async function handleLogout() {
+            if (confirm('Yakin ingin keluar dari dashboard?')) {
+                try {
+                    // Hapus session di server
+                    await fetch('logout.php', { method: 'POST', credentials: 'include' });
+                } catch (e) { /* lanjut meski server error */ }
+                // Hapus cache lokal
+                sessionStorage.removeItem(SESSION_KEY);
+                localStorage.removeItem(SESSION_KEY);
+                window.location.replace('login.html');
             }
         }
 
@@ -1889,6 +1982,12 @@
 
         // Fungsi untuk membuka modal update
         function openUpdateModal(index) {
+            // Blokir akses untuk Viewer
+            if (!canEdit()) {
+                alert('⛔ Anda tidak memiliki akses untuk mengubah status pengadaan.\nHubungi Administrator untuk perubahan data.');
+                return;
+            }
+
             const item = pengadaanData[index];
             currentUpdateIndex = index;
             
@@ -1988,6 +2087,7 @@
                 // Kirim request ke server
                 const response = await fetch('update_data.php', {
                     method: 'POST',
+                    credentials: 'include',
                     headers: {
                         'Content-Type': 'application/json'
                     },
@@ -2017,7 +2117,7 @@
                 // Reload data dari Google Sheets untuk verifikasi
                 setTimeout(async () => {
                     try {
-                        const verifyResponse = await fetch('get_data.php');
+                        const verifyResponse = await fetch('get_data.php', { credentials: 'include', cache: 'no-store' });
                         const verifyData = await verifyResponse.json();
                         if (verifyData.success) {
                             pengadaanData = verifyData.data;

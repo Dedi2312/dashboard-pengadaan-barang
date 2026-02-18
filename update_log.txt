@@ -610,3 +610,54 @@
     "error": "HTTP Error: 400 - Pastikan Google Apps Script sudah di-deploy dengan benar"
 }
 --------------------------------------------------------------------------------
+[2026-02-17 06:44:35] 🚀 Request received
+{
+    "method": "POST",
+    "remote_addr": "::1"
+}
+--------------------------------------------------------------------------------
+[2026-02-17 06:44:35] 📝 Received data
+{
+    "raw_json_length": 90,
+    "parsed_data": {
+        "rowIndex": 0,
+        "progressPengadaan": "Selesai",
+        "keterangan": "",
+        "tanggalSelesai": "15\/02\/2026"
+    }
+}
+--------------------------------------------------------------------------------
+[2026-02-17 06:44:35] 🔄 Processing update
+{
+    "rowIndex": 0,
+    "status": "Selesai"
+}
+--------------------------------------------------------------------------------
+[2026-02-17 06:44:35] 📤 Sending data to Apps Script
+{
+    "rowIndex": 0,
+    "progressPengadaan": "Selesai",
+    "keterangan": "",
+    "tanggalSelesai": "15\/02\/2026"
+}
+--------------------------------------------------------------------------------
+[2026-02-17 06:44:41] 📥 cURL Response
+{
+    "httpCode": 400,
+    "error": "",
+    "response": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 400 (Bad Request)!!1<\/title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px\/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(\/\/www.google.com\/images\/errors\/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px ",
+    "effective_url": "https:\/\/script.googleusercontent.com\/macros\/echo?user_content_key=AY5xjrSSFW5yfmg3S0yvXBBPivCDlsvEEB4GI_EyLFAC7SEjFQjkS6XSmUFWrcQKl1IuCgyoFDdaraPMnAG-EhE_GT6ZnVZANKUBafwKzt2hBZTa-cKbvsPd-My32db1pN8hD6GfYo7YsSUBOwwbRTQJas4lnfvAyIzwHEEkgSx-MaylPjX3vbbR24v6uFRf9BzFr-4CWDMBX7gbk5WK9OkPcM219HimisW5OkjHDkTyd2Z0PhOaZiOWfbvOY5wyRD9af8zmvrDsg0LWMTcBR4LwLGsKbe7NKg&lib=MEH4WkDgTj6W8HxH0xukYY6rjw0K-Khxf"
+}
+--------------------------------------------------------------------------------
+[2026-02-17 06:44:41] ❌ HTTP Error
+{
+    "httpCode": 400,
+    "response": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 400 (Bad Request)!!1<\/title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px\/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(\/\/www.google.com\/images\/errors\/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/1x\/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) no-repeat 0% 0%\/100% 100%;-moz-border-image:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  <\/style>\n  <a href=\/\/www.google.com\/><span id=logo aria-label=Google><\/span><\/a>\n  <p><b>400.<\/b> <ins>That’s an error.<\/ins>\n  <p>Your client has issued a malformed or illegal request.  <ins>That’s all we know.<\/ins>\n"
+}
+--------------------------------------------------------------------------------
+[2026-02-17 06:44:41] ✅ Final result
+{
+    "success": false,
+    "error": "HTTP Error: 400 - Pastikan Google Apps Script sudah di-deploy dengan benar"
+}
+--------------------------------------------------------------------------------

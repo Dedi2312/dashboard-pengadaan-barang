@@ -1,0 +1,45 @@
+# ============================================================
+# .htaccess — Keamanan Tambahan Level Server
+# Letakkan di folder yang sama dengan index.html
+# ============================================================
+
+# ── Blokir akses langsung ke file sensitif ───────────────────────
+<FilesMatch "^(update_log\.txt|get_users\.php|\.env|.*\.log)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# ── Sembunyikan versi PHP & server dari header response ──────────
+ServerSignature Off
+<IfModule mod_headers.c>
+    Header unset X-Powered-By
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set X-XSS-Protection "1; mode=block"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# ── Nonaktifkan directory listing ────────────────────────────────
+Options -Indexes
+
+# ── Proteksi .htaccess itu sendiri ───────────────────────────────
+<Files .htaccess>
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+# ── Paksa HTTPS (aktifkan jika sudah pakai SSL) ──────────────────
+# <IfModule mod_rewrite.c>
+#     RewriteEngine On
+#     RewriteCond %{HTTPS} off
+#     RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+# </IfModule>
+
+# ── Session cookie lebih aman ────────────────────────────────────
+<IfModule mod_php.c>
+    php_flag session.cookie_httponly On
+    php_flag session.use_strict_mode On
+    php_value session.cookie_samesite Strict
+    # Aktifkan jika sudah HTTPS:
+    # php_flag session.cookie_secure On
+</IfModule>
