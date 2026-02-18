@@ -1,0 +1,612 @@
+[2026-02-15 15:23:32] 🚀 Request received
+{
+    "method": "POST",
+    "remote_addr": "::1"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:23:32] 📝 Received data
+{
+    "raw_json_length": 89,
+    "parsed_data": {
+        "rowIndex": 2,
+        "progressPengadaan": "Proses Pengadaan",
+        "keterangan": "",
+        "tanggalSelesai": ""
+    }
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:23:32] 🔄 Processing update
+{
+    "rowIndex": 2,
+    "status": "Proses Pengadaan"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:23:32] 📤 Sending data to Apps Script
+{
+    "rowIndex": 2,
+    "progressPengadaan": "Proses Pengadaan",
+    "keterangan": "",
+    "tanggalSelesai": ""
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:23:35] 📥 cURL Response
+{
+    "httpCode": 400,
+    "error": "",
+    "response": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 400 (Bad Request)!!1<\/title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px\/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(\/\/www.google.com\/images\/errors\/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px ",
+    "effective_url": "https:\/\/script.googleusercontent.com\/macros\/echo?user_content_key=AehSKLgOwW0NioN4xnN6ck2adR2uF-4uL-I6awr6bwCopsGR_wEkjb9_jKE6cK1vxbuwCxyeRyP1BTJTJ1UN-RLtws0BokesC7tpPtVyyrz6GVoaC_mfbTqIjZ1dAHr3GQm9TDuYy5nh15xfNbtiS-z319PneJumYxj4SlaJOn12FJ8CncZjc5mdRjqOEp9u8vtXcHLoASh55mWqwVhrh1Tp8Um3-Io7zReoJ3gZq4FT5lW9p_NZDKjpPN3QQ3fvIaO4BkHNGf6afuO8sWC6rKFpH6VFCNtwyg&lib=MEH4WkDgTj6W8HxH0xukYY6rjw0K-Khxf"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:23:35] ❌ HTTP Error
+{
+    "httpCode": 400,
+    "response": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 400 (Bad Request)!!1<\/title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px\/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(\/\/www.google.com\/images\/errors\/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/1x\/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) no-repeat 0% 0%\/100% 100%;-moz-border-image:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  <\/style>\n  <a href=\/\/www.google.com\/><span id=logo aria-label=Google><\/span><\/a>\n  <p><b>400.<\/b> <ins>That’s an error.<\/ins>\n  <p>Your client has issued a malformed or illegal request.  <ins>That’s all we know.<\/ins>\n"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:23:35] ✅ Final result
+{
+    "success": false,
+    "error": "HTTP Error: 400 - Pastikan Google Apps Script sudah di-deploy dengan benar"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:25:09] 🚀 Request received
+{
+    "method": "POST",
+    "remote_addr": "::1"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:25:09] 📝 Received data
+{
+    "raw_json_length": 89,
+    "parsed_data": {
+        "rowIndex": 3,
+        "progressPengadaan": "Proses Pengadaan",
+        "keterangan": "",
+        "tanggalSelesai": ""
+    }
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:25:09] 🔄 Processing update
+{
+    "rowIndex": 3,
+    "status": "Proses Pengadaan"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:25:09] 📤 Sending data to Apps Script
+{
+    "rowIndex": 3,
+    "progressPengadaan": "Proses Pengadaan",
+    "keterangan": "",
+    "tanggalSelesai": ""
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:25:12] 📥 cURL Response
+{
+    "httpCode": 400,
+    "error": "",
+    "response": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 400 (Bad Request)!!1<\/title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px\/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(\/\/www.google.com\/images\/errors\/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px ",
+    "effective_url": "https:\/\/script.googleusercontent.com\/macros\/echo?user_content_key=AehSKLibKK4o1hSj81fXNLHRtcDT37gHJnzdf0sliw17q2GQfSAPp_lvSH7RTmr9-zJvesrQSEeTFBgP_wsy69mSqFCCPlKoisbBtPYcr8_bkWm0V_DEHZPIrd7soI1obcyaoDca0N4v7n5Sf7Sg1quE_NAd_ijtLvtfKFOoukp7vaTi2B0AkixTs0ACVSmzrfolFJdZLEHVZkmzgaS0EnvzCIfEUyKvjJWY_2MQ0ANcltpNle2jYZrDnLFWrxIgMID_EMAMoF8dCXHfvUYj4EVwsV6TASBKQw&lib=MEH4WkDgTj6W8HxH0xukYY6rjw0K-Khxf"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:25:12] ❌ HTTP Error
+{
+    "httpCode": 400,
+    "response": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 400 (Bad Request)!!1<\/title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px\/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(\/\/www.google.com\/images\/errors\/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/1x\/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) no-repeat 0% 0%\/100% 100%;-moz-border-image:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  <\/style>\n  <a href=\/\/www.google.com\/><span id=logo aria-label=Google><\/span><\/a>\n  <p><b>400.<\/b> <ins>That’s an error.<\/ins>\n  <p>Your client has issued a malformed or illegal request.  <ins>That’s all we know.<\/ins>\n"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:25:12] ✅ Final result
+{
+    "success": false,
+    "error": "HTTP Error: 400 - Pastikan Google Apps Script sudah di-deploy dengan benar"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:26:59] 🚀 Request received
+{
+    "method": "POST",
+    "remote_addr": "::1"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:26:59] 📝 Received data
+{
+    "raw_json_length": 89,
+    "parsed_data": {
+        "rowIndex": 3,
+        "progressPengadaan": "Proses Pengadaan",
+        "keterangan": "",
+        "tanggalSelesai": ""
+    }
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:26:59] 🔄 Processing update
+{
+    "rowIndex": 3,
+    "status": "Proses Pengadaan"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:26:59] 📤 Sending data to Apps Script
+{
+    "rowIndex": 3,
+    "progressPengadaan": "Proses Pengadaan",
+    "keterangan": "",
+    "tanggalSelesai": ""
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:27:02] 📥 cURL Response
+{
+    "httpCode": 400,
+    "error": "",
+    "response": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 400 (Bad Request)!!1<\/title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px\/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(\/\/www.google.com\/images\/errors\/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px ",
+    "effective_url": "https:\/\/script.googleusercontent.com\/macros\/echo?user_content_key=AehSKLiObAwdBuS95Hc3Be4d7XmLMHT84oaQW-NRnxjqfO16qFCE2mha_YsyWDlsWprVXsz3WBCYPqwX44ILx9qUOd8GuJfi4sRLKOx_J17R5uytXr6JCKHinvNC9pdABOxOmudEHlc1sWqT5bdpuRFIJniaECmtqVg6jYsMd5Ni_PBaRkAaDUumsBBH0VUrz1GJ_f3uJIZBdnv1QSdMGb41QtyUj7JyyE9-zobexkYfaWEL-3WI7H5TNDE9WM1YWviRK44f7AtkzPtI2RkwhrUV7cuvIacxhA&lib=MEH4WkDgTj6W8HxH0xukYY6rjw0K-Khxf"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:27:02] ❌ HTTP Error
+{
+    "httpCode": 400,
+    "response": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 400 (Bad Request)!!1<\/title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px\/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(\/\/www.google.com\/images\/errors\/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/1x\/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) no-repeat 0% 0%\/100% 100%;-moz-border-image:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  <\/style>\n  <a href=\/\/www.google.com\/><span id=logo aria-label=Google><\/span><\/a>\n  <p><b>400.<\/b> <ins>That’s an error.<\/ins>\n  <p>Your client has issued a malformed or illegal request.  <ins>That’s all we know.<\/ins>\n"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:27:02] ✅ Final result
+{
+    "success": false,
+    "error": "HTTP Error: 400 - Pastikan Google Apps Script sudah di-deploy dengan benar"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:37:07] 🚀 Request received
+{
+    "method": "POST",
+    "remote_addr": "::1"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:37:07] 📝 Received data
+{
+    "raw_json_length": 89,
+    "parsed_data": {
+        "rowIndex": 5,
+        "progressPengadaan": "Proses Pengadaan",
+        "keterangan": "",
+        "tanggalSelesai": ""
+    }
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:37:07] 🔄 Processing update
+{
+    "rowIndex": 5,
+    "status": "Proses Pengadaan"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:37:07] 📤 Sending data to Apps Script
+{
+    "rowIndex": 5,
+    "progressPengadaan": "Proses Pengadaan",
+    "keterangan": "",
+    "tanggalSelesai": ""
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:37:11] 📥 cURL Response
+{
+    "httpCode": 400,
+    "error": "",
+    "response": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 400 (Bad Request)!!1<\/title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px\/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(\/\/www.google.com\/images\/errors\/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px ",
+    "effective_url": "https:\/\/script.googleusercontent.com\/macros\/echo?user_content_key=AehSKLgtmv9Du6DToBldtVxKUmkG2PwgkpVo0BKAu9rfBWAm_m2UIvbtNWmMvoPeSaIx_1CFH52xlbQ1mCo3_t_3PJ9voHcHlw15Ff8A6meDlPt4UWXJJUJ6_PwkxvkCmC7qjJzt0JFMCS8lDWqJRmFxVROOysq1gJ3NziKViCnLd4mybNautUcgDW8VgRl1ijYveC1moIPz6UAoqPdNFCXsgO2q0uZj25s5STjG2BdpFXdYXHM-BZdwU38gOtfA6ZHH3aqtx_ee__7aU5Rz9RVYaKNcOpo7pQ&lib=MEH4WkDgTj6W8HxH0xukYY6rjw0K-Khxf"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:37:11] ❌ HTTP Error
+{
+    "httpCode": 400,
+    "response": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 400 (Bad Request)!!1<\/title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px\/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(\/\/www.google.com\/images\/errors\/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/1x\/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) no-repeat 0% 0%\/100% 100%;-moz-border-image:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  <\/style>\n  <a href=\/\/www.google.com\/><span id=logo aria-label=Google><\/span><\/a>\n  <p><b>400.<\/b> <ins>That’s an error.<\/ins>\n  <p>Your client has issued a malformed or illegal request.  <ins>That’s all we know.<\/ins>\n"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:37:11] ✅ Final result
+{
+    "success": false,
+    "error": "HTTP Error: 400 - Pastikan Google Apps Script sudah di-deploy dengan benar"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:52:17] 🚀 Request received
+{
+    "method": "POST",
+    "remote_addr": "::1"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:52:17] 📝 Received data
+{
+    "raw_json_length": 90,
+    "parsed_data": {
+        "rowIndex": 0,
+        "progressPengadaan": "Selesai",
+        "keterangan": "",
+        "tanggalSelesai": "15\/02\/2026"
+    }
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:52:17] 🔄 Processing update
+{
+    "rowIndex": 0,
+    "status": "Selesai"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:52:17] 📤 Sending data to Apps Script
+{
+    "rowIndex": 0,
+    "progressPengadaan": "Selesai",
+    "keterangan": "",
+    "tanggalSelesai": "15\/02\/2026"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:52:20] 📥 cURL Response
+{
+    "httpCode": 400,
+    "error": "",
+    "response": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 400 (Bad Request)!!1<\/title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px\/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(\/\/www.google.com\/images\/errors\/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px ",
+    "effective_url": "https:\/\/script.googleusercontent.com\/macros\/echo?user_content_key=AY5xjrQiTuK_QZzxBhjLUQUgb4FvBWRm7FKmfHd_a5KshEjPX_fRVocqcdsppSEs34EP_1ytGinwyqCdz4sTEdyThK3RaOUbS0XdcHTbur2tffVO2DZ6W30KFzunlMxDHuJ2ZnHpfrYlqWLG1edJfS1U8PAf04AGJuY6Qtg0YGJ--fafROwh_8p9NMFN2OVmyKw-6137k5sEJieSQJbUCbGvTWa1e286SMEhFydkVp-54SvJrZu6nqC_3GBkc5nYrhkbq40vPduAp4ugjYvz-YhskyQbz8fGbg&lib=MEH4WkDgTj6W8HxH0xukYY6rjw0K-Khxf"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:52:20] ❌ HTTP Error
+{
+    "httpCode": 400,
+    "response": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 400 (Bad Request)!!1<\/title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px\/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(\/\/www.google.com\/images\/errors\/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/1x\/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) no-repeat 0% 0%\/100% 100%;-moz-border-image:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  <\/style>\n  <a href=\/\/www.google.com\/><span id=logo aria-label=Google><\/span><\/a>\n  <p><b>400.<\/b> <ins>That’s an error.<\/ins>\n  <p>Your client has issued a malformed or illegal request.  <ins>That’s all we know.<\/ins>\n"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:52:20] ✅ Final result
+{
+    "success": false,
+    "error": "HTTP Error: 400 - Pastikan Google Apps Script sudah di-deploy dengan benar"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:53:50] 🚀 Request received
+{
+    "method": "POST",
+    "remote_addr": "::1"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:53:50] 📝 Received data
+{
+    "raw_json_length": 80,
+    "parsed_data": {
+        "rowIndex": 1,
+        "progressPengadaan": "Ditolak",
+        "keterangan": "",
+        "tanggalSelesai": ""
+    }
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:53:50] 🔄 Processing update
+{
+    "rowIndex": 1,
+    "status": "Ditolak"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:53:50] 📤 Sending data to Apps Script
+{
+    "rowIndex": 1,
+    "progressPengadaan": "Ditolak",
+    "keterangan": "",
+    "tanggalSelesai": ""
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:53:52] 📥 cURL Response
+{
+    "httpCode": 400,
+    "error": "",
+    "response": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 400 (Bad Request)!!1<\/title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px\/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(\/\/www.google.com\/images\/errors\/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px ",
+    "effective_url": "https:\/\/script.googleusercontent.com\/macros\/echo?user_content_key=AY5xjrQswug4gZl8KqeNWBINNPLKOJJ0_ZE8aA28qeavZoY67dxsoW9xbeybc1s1lNeTqcv3gI4QSDuaUvTU_hZ-T1YqlP83tHR7-bfVQd7F71BFAt9x9pMveu22dZ9K4lUwvEjcEjAf4fW8RTFLO2wgrWJWAxiF9n6MbeBa8FZ3btNDoC5I9ibNrBeEJFpez6UzOrWbKQlvUQXf7SmA0yDd_VsPEn6HuP_VMLPin01z9hhl4V2_1VXst4fyIc6lMLozXrovKr2viEz4T9o6zt-C8NoM966H2w&lib=MEH4WkDgTj6W8HxH0xukYY6rjw0K-Khxf"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:53:52] ❌ HTTP Error
+{
+    "httpCode": 400,
+    "response": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 400 (Bad Request)!!1<\/title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px\/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(\/\/www.google.com\/images\/errors\/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/1x\/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) no-repeat 0% 0%\/100% 100%;-moz-border-image:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  <\/style>\n  <a href=\/\/www.google.com\/><span id=logo aria-label=Google><\/span><\/a>\n  <p><b>400.<\/b> <ins>That’s an error.<\/ins>\n  <p>Your client has issued a malformed or illegal request.  <ins>That’s all we know.<\/ins>\n"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 15:53:52] ✅ Final result
+{
+    "success": false,
+    "error": "HTTP Error: 400 - Pastikan Google Apps Script sudah di-deploy dengan benar"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 16:06:36] 🚀 Request received
+{
+    "method": "POST",
+    "remote_addr": "::1"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 16:06:36] 📝 Received data
+{
+    "raw_json_length": 80,
+    "parsed_data": {
+        "rowIndex": 2,
+        "progressPengadaan": "Ditolak",
+        "keterangan": "",
+        "tanggalSelesai": ""
+    }
+}
+--------------------------------------------------------------------------------
+[2026-02-15 16:06:36] 🔄 Processing update
+{
+    "rowIndex": 2,
+    "status": "Ditolak"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 16:06:36] 📤 Sending data to Apps Script
+{
+    "rowIndex": 2,
+    "progressPengadaan": "Ditolak",
+    "keterangan": "",
+    "tanggalSelesai": ""
+}
+--------------------------------------------------------------------------------
+[2026-02-15 16:06:40] 📥 cURL Response
+{
+    "httpCode": 400,
+    "error": "",
+    "response": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 400 (Bad Request)!!1<\/title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px\/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(\/\/www.google.com\/images\/errors\/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px ",
+    "effective_url": "https:\/\/script.googleusercontent.com\/macros\/echo?user_content_key=AY5xjrSpb2nxG3HB4h9eipdOTyDKsi5T089C76oIcnz5b3rmrIajmGjQXg1J6KADV2umD1uGvm1GeICAc9-QrSwyjKh_13q1z56_1w9IrPqZ2OvAHOtlBbCBp25ksmzlhjzXmhU5WC3mmXMaojqWtn-jIkOmb8ddI6UcfbuX96KOYA0pAy1FcMSy_Fj5UVFZwIMLSdNewWvq4Um_2c7kKLozd5RBVeUu1azdadhR2RQGWcVbUdDK5tCnL1zeb3Vlc8a4sHQYoSZHSzsaegPYPo4_Ni9axyTl6w&lib=MEH4WkDgTj6W8HxH0xukYY6rjw0K-Khxf"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 16:06:40] ❌ HTTP Error
+{
+    "httpCode": 400,
+    "response": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 400 (Bad Request)!!1<\/title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px\/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(\/\/www.google.com\/images\/errors\/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/1x\/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) no-repeat 0% 0%\/100% 100%;-moz-border-image:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  <\/style>\n  <a href=\/\/www.google.com\/><span id=logo aria-label=Google><\/span><\/a>\n  <p><b>400.<\/b> <ins>That’s an error.<\/ins>\n  <p>Your client has issued a malformed or illegal request.  <ins>That’s all we know.<\/ins>\n"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 16:06:40] ✅ Final result
+{
+    "success": false,
+    "error": "HTTP Error: 400 - Pastikan Google Apps Script sudah di-deploy dengan benar"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 16:07:30] 🚀 Request received
+{
+    "method": "POST",
+    "remote_addr": "::1"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 16:07:30] 📝 Received data
+{
+    "raw_json_length": 80,
+    "parsed_data": {
+        "rowIndex": 7,
+        "progressPengadaan": "Ditolak",
+        "keterangan": "",
+        "tanggalSelesai": ""
+    }
+}
+--------------------------------------------------------------------------------
+[2026-02-15 16:07:30] 🔄 Processing update
+{
+    "rowIndex": 7,
+    "status": "Ditolak"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 16:07:30] 📤 Sending data to Apps Script
+{
+    "rowIndex": 7,
+    "progressPengadaan": "Ditolak",
+    "keterangan": "",
+    "tanggalSelesai": ""
+}
+--------------------------------------------------------------------------------
+[2026-02-15 16:07:33] 📥 cURL Response
+{
+    "httpCode": 400,
+    "error": "",
+    "response": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 400 (Bad Request)!!1<\/title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px\/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(\/\/www.google.com\/images\/errors\/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px ",
+    "effective_url": "https:\/\/script.googleusercontent.com\/macros\/echo?user_content_key=AY5xjrQQUUq_kdnaGZLLzP1hr1dnEM-RXRudTrX7JDOYe1K_N5gsvCJIuAA1epHrfrgMhncz_rpJQSw_2VksFQWHWLCY4ScBGIhwSjeIT-tdnwRxRIRYdOcWNujIBY_L0hpJXeMOtaEifC4h21vqfa8Ucx3WIgaKXALa0MTSyvHIbwRiKuYpffDChVM5gZHy8D4qdV5BoF-Rgds6rIvt5HzxA8aYWV-NytDuboGUkYgqTOUWG46yLR9gyLenUolP6V84Sx-d3l26Fo8udpJXu3gZqnCMcKsSvg&lib=MEH4WkDgTj6W8HxH0xukYY6rjw0K-Khxf"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 16:07:33] ❌ HTTP Error
+{
+    "httpCode": 400,
+    "response": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 400 (Bad Request)!!1<\/title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px\/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(\/\/www.google.com\/images\/errors\/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/1x\/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) no-repeat 0% 0%\/100% 100%;-moz-border-image:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  <\/style>\n  <a href=\/\/www.google.com\/><span id=logo aria-label=Google><\/span><\/a>\n  <p><b>400.<\/b> <ins>That’s an error.<\/ins>\n  <p>Your client has issued a malformed or illegal request.  <ins>That’s all we know.<\/ins>\n"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 16:07:33] ✅ Final result
+{
+    "success": false,
+    "error": "HTTP Error: 400 - Pastikan Google Apps Script sudah di-deploy dengan benar"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 16:08:46] 🚀 Request received
+{
+    "method": "POST",
+    "remote_addr": "::1"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 16:08:46] 📝 Received data
+{
+    "raw_json_length": 96,
+    "parsed_data": {
+        "rowIndex": 5,
+        "progressPengadaan": "Proses Pengadaan",
+        "keterangan": "ghfhgfh",
+        "tanggalSelesai": ""
+    }
+}
+--------------------------------------------------------------------------------
+[2026-02-15 16:08:46] 🔄 Processing update
+{
+    "rowIndex": 5,
+    "status": "Proses Pengadaan"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 16:08:46] 📤 Sending data to Apps Script
+{
+    "rowIndex": 5,
+    "progressPengadaan": "Proses Pengadaan",
+    "keterangan": "ghfhgfh",
+    "tanggalSelesai": ""
+}
+--------------------------------------------------------------------------------
+[2026-02-15 16:08:49] 📥 cURL Response
+{
+    "httpCode": 400,
+    "error": "",
+    "response": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 400 (Bad Request)!!1<\/title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px\/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(\/\/www.google.com\/images\/errors\/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px ",
+    "effective_url": "https:\/\/script.googleusercontent.com\/macros\/echo?user_content_key=AY5xjrSJpWIL447dMMy1mtWOgFu3kzejaJPfXtbJC86O_GAbOAwVcZNcjD0nsIWeF0uqBkKUjax7JbJuWy_y85CZooc_0LaPVREFjxC0tQSw4kVeWo-dkV_wv2LX_wMtOcW7YSau55d6yroeqg5OzY8vyOjiiZ0lVhSlc3s3Sfsjg3ee95RAcRvLRa1MTIfgF5R15befHzlKz4gOeLw5sRUhu-KHIhWzKbITYvP01v8EoS4THlWGTkR4sLhKbR4lGXd-7ixqPwUx33Q3yxzzLNROsJIviWWELg&lib=MEH4WkDgTj6W8HxH0xukYY6rjw0K-Khxf"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 16:08:49] ❌ HTTP Error
+{
+    "httpCode": 400,
+    "response": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 400 (Bad Request)!!1<\/title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px\/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(\/\/www.google.com\/images\/errors\/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/1x\/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) no-repeat 0% 0%\/100% 100%;-moz-border-image:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  <\/style>\n  <a href=\/\/www.google.com\/><span id=logo aria-label=Google><\/span><\/a>\n  <p><b>400.<\/b> <ins>That’s an error.<\/ins>\n  <p>Your client has issued a malformed or illegal request.  <ins>That’s all we know.<\/ins>\n"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 16:08:49] ✅ Final result
+{
+    "success": false,
+    "error": "HTTP Error: 400 - Pastikan Google Apps Script sudah di-deploy dengan benar"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 16:37:21] 🚀 Request received
+{
+    "method": "POST",
+    "remote_addr": "::1"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 16:37:21] 📝 Received data
+{
+    "raw_json_length": 87,
+    "parsed_data": {
+        "rowIndex": 5,
+        "progressPengadaan": "Ditolak",
+        "keterangan": "ghfhgfh",
+        "tanggalSelesai": ""
+    }
+}
+--------------------------------------------------------------------------------
+[2026-02-15 16:37:21] 🔄 Processing update
+{
+    "rowIndex": 5,
+    "status": "Ditolak"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 16:37:21] 📤 Sending data to Apps Script
+{
+    "rowIndex": 5,
+    "progressPengadaan": "Ditolak",
+    "keterangan": "ghfhgfh",
+    "tanggalSelesai": ""
+}
+--------------------------------------------------------------------------------
+[2026-02-15 16:37:24] 📥 cURL Response
+{
+    "httpCode": 400,
+    "error": "",
+    "response": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 400 (Bad Request)!!1<\/title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px\/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(\/\/www.google.com\/images\/errors\/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px ",
+    "effective_url": "https:\/\/script.googleusercontent.com\/macros\/echo?user_content_key=AehSKLiSeD3A8DBpyM-QLgqvwkSjWiLx3VP6q96CTnOox9-Umsf-d5pyvYwGj4vpKjrF4J6qMG4eIqZXqYHAHwX6UJZ838p-Mg3hJsbJw6g7iEbLZAiVQsh-2Uin3Fli5DlV6yoEY2JecfBrUOJmn_fjl1RnvpyxuUnIuH2tgKRmt9sz8OkFddvMS6XI3HbQSE3uooouHUEHP96Se3oZY7UGphdTGnYEI-SY5a72h7xtmC7H27yeiomMGT8q5YhksxbbVM9a8ay_Css06dvgOBy2ZRMOjEgd2w&lib=MEH4WkDgTj6W8HxH0xukYY6rjw0K-Khxf"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 16:37:24] ❌ HTTP Error
+{
+    "httpCode": 400,
+    "response": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 400 (Bad Request)!!1<\/title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px\/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(\/\/www.google.com\/images\/errors\/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/1x\/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) no-repeat 0% 0%\/100% 100%;-moz-border-image:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  <\/style>\n  <a href=\/\/www.google.com\/><span id=logo aria-label=Google><\/span><\/a>\n  <p><b>400.<\/b> <ins>That’s an error.<\/ins>\n  <p>Your client has issued a malformed or illegal request.  <ins>That’s all we know.<\/ins>\n"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 16:37:24] ✅ Final result
+{
+    "success": false,
+    "error": "HTTP Error: 400 - Pastikan Google Apps Script sudah di-deploy dengan benar"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 17:13:15] 🚀 Request received
+{
+    "method": "POST",
+    "remote_addr": "::1"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 17:13:15] 📝 Received data
+{
+    "raw_json_length": 90,
+    "parsed_data": {
+        "rowIndex": 7,
+        "progressPengadaan": "Selesai",
+        "keterangan": "",
+        "tanggalSelesai": "15\/02\/2026"
+    }
+}
+--------------------------------------------------------------------------------
+[2026-02-15 17:13:15] 🔄 Processing update
+{
+    "rowIndex": 7,
+    "status": "Selesai"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 17:13:15] 📤 Sending data to Apps Script
+{
+    "rowIndex": 7,
+    "progressPengadaan": "Selesai",
+    "keterangan": "",
+    "tanggalSelesai": "15\/02\/2026"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 17:13:18] 📥 cURL Response
+{
+    "httpCode": 400,
+    "error": "",
+    "response": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 400 (Bad Request)!!1<\/title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px\/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(\/\/www.google.com\/images\/errors\/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px ",
+    "effective_url": "https:\/\/script.googleusercontent.com\/macros\/echo?user_content_key=AY5xjrQ3adiua2a0OwRks8UKbABsNwHWcomkU5OdiCRXNnMR9-n7Y-GlvEXLabK62hW29rgDGM2RoD5J7D4EgcS29ipW2GHYsYBmJLiG6fPkM8MO_F2eTlKCRvoPSolhT21Z2Wnfgy4_WohHpa1O-XMoNxkya3ND_Ocggy7JudZAwMYZDHaY_8AKVKGuGZ8Mq4i-ZUi-nPtI9jJen-Y75h2O72LhtBTIVGSZkvZ4668-ri8iplr5UPh9ysTTOEW_Gpvp4N-qs1i4Cta07o2t_wGq6yMhJui35w&lib=MEH4WkDgTj6W8HxH0xukYY6rjw0K-Khxf"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 17:13:18] ❌ HTTP Error
+{
+    "httpCode": 400,
+    "response": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 400 (Bad Request)!!1<\/title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px\/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(\/\/www.google.com\/images\/errors\/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/1x\/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) no-repeat 0% 0%\/100% 100%;-moz-border-image:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  <\/style>\n  <a href=\/\/www.google.com\/><span id=logo aria-label=Google><\/span><\/a>\n  <p><b>400.<\/b> <ins>That’s an error.<\/ins>\n  <p>Your client has issued a malformed or illegal request.  <ins>That’s all we know.<\/ins>\n"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 17:13:18] ✅ Final result
+{
+    "success": false,
+    "error": "HTTP Error: 400 - Pastikan Google Apps Script sudah di-deploy dengan benar"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 17:13:56] 🚀 Request received
+{
+    "method": "POST",
+    "remote_addr": "::1"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 17:13:56] 📝 Received data
+{
+    "raw_json_length": 89,
+    "parsed_data": {
+        "rowIndex": 0,
+        "progressPengadaan": "Proses Pengadaan",
+        "keterangan": "",
+        "tanggalSelesai": ""
+    }
+}
+--------------------------------------------------------------------------------
+[2026-02-15 17:13:56] 🔄 Processing update
+{
+    "rowIndex": 0,
+    "status": "Proses Pengadaan"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 17:13:56] 📤 Sending data to Apps Script
+{
+    "rowIndex": 0,
+    "progressPengadaan": "Proses Pengadaan",
+    "keterangan": "",
+    "tanggalSelesai": ""
+}
+--------------------------------------------------------------------------------
+[2026-02-15 17:13:58] 📥 cURL Response
+{
+    "httpCode": 400,
+    "error": "",
+    "response": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 400 (Bad Request)!!1<\/title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px\/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(\/\/www.google.com\/images\/errors\/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px ",
+    "effective_url": "https:\/\/script.googleusercontent.com\/macros\/echo?user_content_key=AY5xjrTvvCppSna6kqt8LosTt1PyDgOHim2BQIaxI3pm2WDYWsNY7IINuHcgxLCKO0svzTKqeBC-pAqSYrzig2TSAzGplAIa__hs3nOy88swJ2dyLHdiMjKZqoioUMyixyjr2synGpEZRmF8aeCFvE0oJwlAo9tpR-hSq0eLJ4FJMMdlyj6l1oE6v67U90FkZLtbUUEnhtbA6rdZX1Z8Cpf0iP0ir39TSfCjvheWxZnWzVKvGcVlLX8OWGvVkCBSNAkeikmq1i-dYXXLODt7meRrnX80yp6fNQ&lib=MEH4WkDgTj6W8HxH0xukYY6rjw0K-Khxf"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 17:13:58] ❌ HTTP Error
+{
+    "httpCode": 400,
+    "response": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 400 (Bad Request)!!1<\/title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px\/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(\/\/www.google.com\/images\/errors\/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/1x\/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) no-repeat 0% 0%\/100% 100%;-moz-border-image:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(\/\/www.google.com\/images\/branding\/googlelogo\/2x\/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  <\/style>\n  <a href=\/\/www.google.com\/><span id=logo aria-label=Google><\/span><\/a>\n  <p><b>400.<\/b> <ins>That’s an error.<\/ins>\n  <p>Your client has issued a malformed or illegal request.  <ins>That’s all we know.<\/ins>\n"
+}
+--------------------------------------------------------------------------------
+[2026-02-15 17:13:58] ✅ Final result
+{
+    "success": false,
+    "error": "HTTP Error: 400 - Pastikan Google Apps Script sudah di-deploy dengan benar"
+}
+--------------------------------------------------------------------------------
