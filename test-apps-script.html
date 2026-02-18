@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Google Apps Script - Debug Error 400</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 2rem;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 2rem;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        
+        h1 {
+            color: #667eea;
+            margin-bottom: 0.5rem;
+        }
+        
+        .subtitle {
+            color: #666;
+            margin-bottom: 2rem;
+        }
+        
+        .section {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+        }
+        
+        .section h2 {
+            color: #667eea;
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: #333;
+        }
+        
+        input, select, textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 1rem;
+            margin-bottom: 1rem;
+            transition: border-color 0.3s;
+        }
+        
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+        
+        button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            width: 100%;
+        }
+        
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+        }
+        
+        button:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+            transform: none;
+        }
+        
+        .result {
+            margin-top: 2rem;
+            padding: 1.5rem;
+            border-radius: 10px;
+            display: none;
+        }
+        
+        .result.show {
+            display: block;
+        }
+        
+        .result.success {
+            background: #d4edda;
+            border: 2px solid #28a745;
+            color: #155724;
+        }
+        
+        .result.error {
+            background: #f8d7da;
+            border: 2px solid #dc3545;
+            color: #721c24;
+        }
+        
+        .result h3 {
+            margin-bottom: 1rem;
+        }
+        
+        pre {
+            background: white;
+            padding: 1rem;
+            border-radius: 8px;
+            overflow-x: auto;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+            font-size: 0.9rem;
+        }
+        
+        .test-buttons {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        
+        .test-buttons button {
+            padding: 0.75rem;
+            font-size: 0.9rem;
+        }
+        
+        .info-box {
+            background: #e7f3ff;
+            border-left: 4px solid #2196F3;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+        }
+        
+        .warning-box {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔬 Test Google Apps Script</h1>
+        <p class="subtitle">Debug tool untuk error 400 pada update status</p>
+        
+        <div class="warning-box">
+            <strong>⚠️ Petunjuk:</strong>
+            <ol style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                <li>Isi URL Apps Script Anda di bawah</li>
+                <li>Test dengan berbagai rowIndex (0, 1, 2)</li>
+                <li>Lihat response detail untuk debug</li>
+            </ol>
+        </div>
+        
+        <div class="section">
+            <h2>🔗 Konfigurasi</h2>
+            
+            <label>Apps Script URL *</label>
+            <input type="text" id="appsScriptUrl" 
+                   placeholder="https://script.google.com/macros/s/YOUR_SCRIPT_ID/exec"
+                   value="https://script.google.com/macros/s/AKfycbyKilJuJx-M7i3Q8QTyXrjC1b1hvoUrcOZRjz7Z0UlfdK9_j3ZKddKywldqe9WP6lbX/exec">
+        </div>
+        
+        <div class="section">
+            <h2>📝 Test Data</h2>
+            
+            <label>Row Index *</label>
+            <input type="number" id="rowIndex" value="0" min="0" max="100">
+            <small style="color: #666; display: block; margin-top: -0.5rem; margin-bottom: 1rem;">
+                0 = data pertama, 1 = data kedua, dst.
+            </small>
+            
+            <label>Progress Pengadaan *</label>
+            <select id="progressPengadaan">
+                <option value="Pending">Pending</option>
+                <option value="Proses Pengadaan">Proses Pengadaan</option>
+                <option value="Selesai">Selesai</option>
+                <option value="Ditolak">Ditolak</option>
+            </select>
+            
+            <label>Keterangan</label>
+            <textarea id="keterangan" rows="3" placeholder="Masukkan keterangan (opsional)">Test update dari debug tool</textarea>
+            
+            <label>Tanggal Selesai (format: DD/MM/YYYY)</label>
+            <input type="text" id="tanggalSelesai" placeholder="14/02/2026">
+        </div>
+        
+        <div class="section">
+            <h2>🚀 Quick Tests</h2>
+            <div class="test-buttons">
+                <button onclick="testRowIndex(0)">Test Row 0</button>
+                <button onclick="testRowIndex(1)">Test Row 1</button>
+                <button onclick="testRowIndex(2)">Test Row 2</button>
+                <button onclick="testGetRequest()">Test GET (Check Version)</button>
+            </div>
+        </div>
+        
+        <button onclick="sendTestRequest()" id="submitBtn">
+            🧪 Send Test Request
+        </button>
+        
+        <div id="result" class="result">
+            <h3 id="resultTitle"></h3>
+            <pre id="resultContent"></pre>
+        </div>
+        
+        <div class="info-box" style="margin-top: 2rem;">
+            <strong>💡 Tips Debugging:</strong>
+            <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                <li><strong>Error 400:</strong> Biasanya masalah validasi data di Apps Script</li>
+                <li><strong>Error 404:</strong> URL Apps Script salah atau deployment inactive</li>
+                <li><strong>CORS Error:</strong> Deployment setting "Who has access" harus "Anyone"</li>
+                <li><strong>Success tapi data tidak update:</strong> Cek Sheet name harus "Sheet1"</li>
+            </ul>
+        </div>
+    </div>
+    
+    <script>
+        async function sendTestRequest() {
+            const resultDiv = document.getElementById('result');
+            const resultTitle = document.getElementById('resultTitle');
+            const resultContent = document.getElementById('resultContent');
+            const submitBtn = document.getElementById('submitBtn');
+            
+            // Get values
+            const url = document.getElementById('appsScriptUrl').value.trim();
+            const rowIndex = parseInt(document.getElementById('rowIndex').value);
+            const progressPengadaan = document.getElementById('progressPengadaan').value;
+            const keterangan = document.getElementById('keterangan').value;
+            const tanggalSelesai = document.getElementById('tanggalSelesai').value;
+            
+            // Validation
+            if (!url) {
+                alert('❌ Apps Script URL tidak boleh kosong!');
+                return;
+            }
+            
+            // Prepare data
+            const requestData = {
+                rowIndex: rowIndex,
+                progressPengadaan: progressPengadaan,
+                keterangan: keterangan,
+                tanggalSelesai: tanggalSelesai
+            };
+            
+            // Show loading
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending request...';
+            resultDiv.className = 'result';
+            
+            try {
+                console.log('Sending request to:', url);
+                console.log('Request data:', requestData);
+                
+                const startTime = Date.now();
+                const response = await fetch(url, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(requestData)
+                });
+                const duration = Date.now() - startTime;
+                
+                console.log('Response status:', response.status);
+                console.log('Response headers:', response.headers);
+                
+                const responseText = await response.text();
+                console.log('Response text:', responseText);
+                
+                let result;
+                try {
+                    result = JSON.parse(responseText);
+                } catch (e) {
+                    result = { 
+                        error: 'Invalid JSON response', 
+                        raw_response: responseText 
+                    };
+                }
+                
+                const debugInfo = {
+                    request: {
+                        url: url,
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: requestData
+                    },
+                    response: {
+                        status: response.status,
+                        statusText: response.statusText,
+                        duration: duration + 'ms',
+                        headers: {
+                            'content-type': response.headers.get('content-type'),
+                            'date': response.headers.get('date')
+                        },
+                        body: result
+                    }
+                };
+                
+                if (response.ok && result.success) {
+                    resultDiv.className = 'result success show';
+                    resultTitle.textContent = '✅ Success!';
+                } else {
+                    resultDiv.className = 'result error show';
+                    resultTitle.textContent = '❌ Error!';
+                }
+                
+                resultContent.textContent = JSON.stringify(debugInfo, null, 2);
+                
+            } catch (error) {
+                console.error('Fetch error:', error);
+                
+                resultDiv.className = 'result error show';
+                resultTitle.textContent = '❌ Network Error!';
+                resultContent.textContent = JSON.stringify({
+                    error: error.message,
+                    stack: error.stack,
+                    request: {
+                        url: url,
+                        data: requestData
+                    }
+                }, null, 2);
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = '🧪 Send Test Request';
+            }
+        }
+        
+        async function testGetRequest() {
+            const url = document.getElementById('appsScriptUrl').value.trim();
+            
+            if (!url) {
+                alert('❌ Apps Script URL tidak boleh kosong!');
+                return;
+            }
+            
+            const resultDiv = document.getElementById('result');
+            const resultTitle = document.getElementById('resultTitle');
+            const resultContent = document.getElementById('resultContent');
+            
+            try {
+                console.log('Testing GET request to:', url);
+                
+                const response = await fetch(url, {
+                    method: 'GET'
+                });
+                
+                const result = await response.json();
+                
+                console.log('GET Response:', result);
+                
+                resultDiv.className = 'result success show';
+                resultTitle.textContent = '✅ GET Request Success!';
+                resultContent.textContent = JSON.stringify({
+                    status: response.status,
+                    response: result,
+                    note: 'Jika ada field "version", itu menandakan Apps Script sudah terupdate'
+                }, null, 2);
+                
+            } catch (error) {
+                resultDiv.className = 'result error show';
+                resultTitle.textContent = '❌ GET Request Failed!';
+                resultContent.textContent = JSON.stringify({
+                    error: error.message,
+                    note: 'Deployment mungkin inactive atau URL salah'
+                }, null, 2);
+            }
+        }
+        
+        function testRowIndex(index) {
+            document.getElementById('rowIndex').value = index;
+            sendTestRequest();
+        }
+        
+        // Auto-fill tanggal selesai jika pilih Selesai
+        document.getElementById('progressPengadaan').addEventListener('change', function() {
+            if (this.value === 'Selesai') {
+                const today = new Date();
+                const dd = String(today.getDate()).padStart(2, '0');
+                const mm = String(today.getMonth() + 1).padStart(2, '0');
+                const yyyy = today.getFullYear();
+                document.getElementById('tanggalSelesai').value = dd + '/' + mm + '/' + yyyy;
+            }
+        });
+    </script>
+</body>
+</html>
